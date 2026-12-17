@@ -1,0 +1,1347 @@
+<!DOCTYPE html>
+<html lang="te" class="scroll-smooth">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Syamala Ladies Tailor - శ్యామల లేడీస్ టైలర్</title>
+    <!-- Tailwind CSS CDN -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <!-- Google Fonts: Telugu (Noto Sans Telugu, Ramabhadra) + Inter & Playfair Display -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=Noto+Sans+Telugu:wght@400;500;600;700;800&family=Playfair+Display:ital,wght@0,600;0,700;1,600&family=Ramabhadra&display=swap" rel="stylesheet">
+    <!-- Font Awesome Icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    colors: {
+                        maroon: {
+                            50: '#FDF3F5',
+                            100: '#F9E1E7',
+                            600: '#9A1D40',
+                            700: '#7A1632',
+                            800: '#5E0F25',
+                            900: '#420919'
+                        },
+                        gold: {
+                            50: '#FDF9EE',
+                            100: '#F9F0D4',
+                            200: '#EFE0AE',
+                            400: '#D4AF37',
+                            500: '#C59B27',
+                            600: '#A67E16',
+                            700: '#7E5E0E'
+                        },
+                        ivory: {
+                            50: '#FFFFFF',
+                            100: '#FFFBF9',
+                            200: '#FAF3EF'
+                        },
+                        ink: {
+                            900: '#1F1418',
+                            700: '#47333A',
+                            500: '#6E555E'
+                        }
+                    },
+                    fontFamily: {
+                        sans: ['"Noto Sans Telugu"', '"Inter"', 'sans-serif'],
+                        heading: ['"Ramabhadra"', '"Noto Sans Telugu"', 'sans-serif'],
+                        serif: ['"Playfair Display"', 'Georgia', 'serif']
+                    },
+                    boxShadow: {
+                        soft: '0 10px 30px -10px rgba(122, 22, 50, 0.12)',
+                        card: '0 4px 20px -4px rgba(31, 20, 24, 0.08)'
+                    }
+                }
+            }
+        }
+    </script>
+
+    <style>
+        body {
+            background-color: #FFFFFF;
+            color: #1F1418;
+            font-family: 'Noto Sans Telugu', 'Inter', sans-serif;
+            overflow-x: hidden;
+        }
+
+        .hero-pearl-bg {
+            background:
+                radial-gradient(circle at 12% 18%, rgba(197, 155, 39, 0.11) 0%, transparent 42%),
+                radial-gradient(circle at 88% 82%, rgba(122, 22, 50, 0.07) 0%, transparent 45%),
+                linear-gradient(180deg, #FFFBF9 0%, #FFFFFF 100%);
+        }
+
+        .font-heading-te {
+            font-family: 'Ramabhadra', 'Noto Sans Telugu', sans-serif;
+        }
+
+        .no-scrollbar::-webkit-scrollbar {
+            display: none;
+        }
+        .no-scrollbar {
+            -ms-overflow-style: none;
+            scrollbar-width: none;
+        }
+
+        @media print {
+            body * {
+                visibility: hidden;
+            }
+            #print-slip-area, #print-slip-area * {
+                visibility: visible;
+            }
+            #print-slip-area {
+                position: absolute;
+                left: 0;
+                top: 0;
+                width: 100%;
+                padding: 20px;
+                background: #FFFFFF;
+                color: #000000;
+            }
+        }
+    </style>
+</head>
+<body class="bg-white text-ink-900 antialiased selection:bg-maroon-100 selection:text-maroon-800">
+
+    <!-- =====================================================================
+         1. STICKY HEADER WITH LOGO, NAVIGATION, PHONE EDIT & PHOTO UPLOAD
+         ===================================================================== -->
+    <header class="sticky top-0 z-40 bg-white/95 backdrop-blur-md border-b border-gold-200 shadow-2xs">
+        <div class="max-w-7xl mx-auto px-3 sm:px-6 lg:px-8">
+            <div class="flex items-center justify-between h-16 sm:h-20 gap-2">
+
+                <!-- Brand Logo & Name -->
+                <a href="#home" class="flex items-center gap-2.5 sm:gap-3 min-w-0 group">
+                    <div class="relative w-11 h-11 sm:w-12 sm:h-12 rounded-full p-0.5 bg-gradient-to-tr from-maroon-700 via-gold-500 to-gold-200 shrink-0 shadow-2xs">
+                        <img
+                            id="header-logo-img"
+                            src="https://i.pinimg.com/736x/b0/28/af/b028af0d333a6a4af484f305c00beb95.jpg"
+                            alt="Syamala Ladies Tailor Logo"
+                            onerror="this.onerror=null; this.src='https://placehold.co/120x120/FFFBF9/7A1632?text=SLT';"
+                            class="w-full h-full rounded-full object-cover bg-ivory-100"
+                        >
+                    </div>
+                    <div class="min-w-0 leading-tight">
+                        <div class="font-serif font-bold text-maroon-700 text-sm sm:text-lg truncate group-hover:text-maroon-800 transition">
+                            Syamala Ladies Tailor
+                        </div>
+                        <div class="font-heading-te text-gold-700 text-xs sm:text-sm truncate">
+                            శ్యామల లేడీస్ టైలర్
+                        </div>
+                    </div>
+                </a>
+
+                <!-- Desktop Navigation -->
+                <nav class="hidden lg:flex items-center gap-5 text-sm font-bold text-ink-700">
+                    <a href="#home" class="hover:text-maroon-700 transition py-2">హోమ్</a>
+                    <a href="#designs-gallery" class="hover:text-maroon-700 transition py-2">కుట్టు డిజైన్లు</a>
+                    <a href="#billing-calculator" class="hover:text-maroon-700 transition py-2">బిల్లు కాలిక్యులేటర్</a>
+                    <a href="#measurements-book" class="hover:text-maroon-700 transition py-2">కొలతల పుస్తకం</a>
+                    <a href="#contact-section" class="hover:text-maroon-700 transition py-2">సంప్రదించండి</a>
+                </nav>
+
+                <!-- Action Buttons: Change Number + Add Stitched Photos -->
+                <div class="flex items-center gap-1.5 sm:gap-2.5 shrink-0">
+                    <button
+                        type="button"
+                        onclick="openPhoneModal()"
+                        class="inline-flex items-center gap-1.5 bg-ivory-100 hover:bg-gold-50 text-maroon-700 border border-gold-400 font-bold text-xs sm:text-sm px-2.5 sm:px-3.5 py-2 rounded-xl transition cursor-pointer shadow-2xs"
+                        title="ఫోన్ నంబర్ మార్చండి"
+                    >
+                        <i class="fa-solid fa-phone text-gold-600"></i>
+                        <span class="hidden sm:inline">నంబర్ మార్చండి</span>
+                        <span class="sm:hidden">నంబర్</span>
+                    </button>
+
+                    <button
+                        type="button"
+                        onclick="openUploadModal()"
+                        class="inline-flex items-center gap-1.5 bg-maroon-700 hover:bg-maroon-800 text-white font-bold text-xs sm:text-sm px-3 sm:px-4 py-2 rounded-xl transition cursor-pointer shadow-soft"
+                    >
+                        <i class="fa-solid fa-camera-retro text-gold-200"></i>
+                        <span class="hidden md:inline">+ కుట్టిన ఫోటోలు జత చేయండి</span>
+                        <span class="md:hidden">+ ఫోటో</span>
+                    </button>
+                </div>
+
+            </div>
+        </div>
+    </header>
+
+    <!-- Toast / Message Notification Banner -->
+    <div id="toast-banner" class="fixed top-20 right-4 z-50 max-w-sm w-full pointer-events-none opacity-0 -translate-y-3 transition-all duration-300">
+        <div id="toast-card" class="pointer-events-auto bg-white border-2 border-gold-400 text-ink-900 rounded-2xl shadow-xl p-4 flex items-start gap-3">
+            <div id="toast-icon" class="w-8 h-8 rounded-full bg-maroon-50 text-maroon-700 flex items-center justify-center shrink-0 mt-0.5">
+                <i class="fa-solid fa-circle-check"></i>
+            </div>
+            <div class="text-xs sm:text-sm font-semibold leading-relaxed flex-1" id="toast-message"></div>
+            <button type="button" onclick="hideToast()" class="text-ink-500 hover:text-maroon-700 cursor-pointer">
+                <i class="fa-solid fa-xmark"></i>
+            </button>
+        </div>
+    </div>
+
+    <!-- =====================================================================
+         2. HERO SECTION INTRODUCING SYAMALA LADIES TAILOR IN TELUGU
+         ===================================================================== -->
+    <section id="home" class="hero-pearl-bg border-b border-gold-200 py-8 sm:py-14 px-4 sm:px-6 lg:px-8">
+        <div class="max-w-7xl mx-auto">
+            <div class="grid grid-cols-1 lg:grid-cols-12 gap-8 lg:gap-10 items-center">
+
+                <!-- Left Column: Telugu Welcome & Stitching Services Highlights -->
+                <div class="lg:col-span-7 space-y-4 sm:space-y-5 text-center lg:text-left">
+                    <div class="inline-flex items-center gap-2 bg-white border border-gold-300 rounded-full px-4 py-1.5 text-xs sm:text-sm font-bold text-maroon-700 shadow-2xs">
+                        <i class="fa-solid fa-sparkles text-gold-600"></i>
+                        <span>Syamala Ladies Tailor • శ్యామల లేడీస్ టైలర్</span>
+                    </div>
+
+                    <h1 class="font-heading-te text-3xl sm:text-4xl lg:text-5xl text-ink-900 leading-snug">
+                        మీ అభిరుచికి తగ్గట్టుగా <span class="text-maroon-700 underline decoration-gold-500 decoration-4 underline-offset-8">అందమైన కుట్టు</span>
+                    </h1>
+
+                    <p class="text-ink-700 text-sm sm:text-lg leading-relaxed max-w-2xl mx-auto lg:mx-0">
+                        మా అమ్మగారి అనుభవంతో ప్రతి బట్టకు పర్ఫెక్ట్ ఫిట్టింగ్, నీట్ ఫినిషింగ్ మరియు సమయానికి డెలివరీ అందిస్తాము. నచ్చిన డిజైన్ చూసి వెంటనే ఫోన్ లేదా WhatsApp ద్వారా సంప్రదించవచ్చు.
+                    </p>
+
+                    <!-- All Stitching Services Badges -->
+                    <div class="flex flex-wrap justify-center lg:justify-start gap-2 pt-1">
+                        <span class="bg-white border border-gold-200 text-ink-900 font-bold text-xs sm:text-sm px-3 py-1.5 rounded-full shadow-2xs">✂️ బ్లౌజ్ డిజైన్లు</span>
+                        <span class="bg-white border border-gold-200 text-ink-900 font-bold text-xs sm:text-sm px-3 py-1.5 rounded-full shadow-2xs">👗 డ్రెస్సులు & కుర్తీలు</span>
+                        <span class="bg-white border border-gold-200 text-ink-900 font-bold text-xs sm:text-sm px-3 py-1.5 rounded-full shadow-2xs">👧 గర్ల్స్ వేర్</span>
+                        <span class="bg-white border border-gold-200 text-ink-900 font-bold text-xs sm:text-sm px-3 py-1.5 rounded-full shadow-2xs">✨ లెహంగాలు</span>
+                        <span class="bg-white border border-gold-200 text-ink-900 font-bold text-xs sm:text-sm px-3 py-1.5 rounded-full shadow-2xs">🪡 ఆల్టరేషన్స్</span>
+                        <span class="bg-white border border-gold-200 text-ink-900 font-bold text-xs sm:text-sm px-3 py-1.5 rounded-full shadow-2xs">🧵 సారీ ఫాల్ & పికో</span>
+                        <span class="bg-white border border-gold-200 text-ink-900 font-bold text-xs sm:text-sm px-3 py-1.5 rounded-full shadow-2xs">👘 ఇతర మహిళల దుస్తులు</span>
+                    </div>
+
+                    <!-- Primary Action Buttons -->
+                    <div class="flex flex-col sm:flex-row items-center justify-center lg:justify-start gap-3 pt-2">
+                        <a href="tel:+916300568966" class="dynamic-call-link w-full sm:w-auto inline-flex items-center justify-center gap-2.5 bg-maroon-700 hover:bg-maroon-800 text-white font-extrabold text-sm sm:text-base px-6 py-3 rounded-2xl shadow-soft transition transform hover:-translate-y-0.5">
+                            <i class="fa-solid fa-phone-volume text-gold-200 text-lg"></i>
+                            <span>ఇప్పుడే ఫోన్ చేయండి</span>
+                        </a>
+
+                        <a href="#designs-gallery" class="w-full sm:w-auto inline-flex items-center justify-center gap-2 bg-white hover:bg-ivory-100 text-maroon-700 border-2 border-gold-400 font-extrabold text-sm sm:text-base px-6 py-3 rounded-2xl shadow-2xs transition">
+                            <i class="fa-solid fa-images text-gold-600"></i>
+                            <span>డిజైన్లు చూడండి</span>
+                        </a>
+
+                        <a href="#billing-calculator" class="w-full sm:w-auto inline-flex items-center justify-center gap-2 bg-gold-50 hover:bg-gold-100 text-gold-700 border border-gold-300 font-extrabold text-sm sm:text-base px-5 py-3 rounded-2xl transition">
+                            <i class="fa-solid fa-calculator"></i>
+                            <span>బిల్లు లెక్కించండి</span>
+                        </a>
+                    </div>
+                </div>
+
+                <!-- Right Column: Featured Boutique Card with Address -->
+                <div class="lg:col-span-5">
+                    <div class="bg-white border-2 border-gold-200 rounded-3xl p-5 sm:p-6 shadow-card space-y-4">
+                        <div class="flex items-center gap-4">
+                            <img
+                                src="https://i.pinimg.com/736x/b0/28/af/b028af0d333a6a4af484f305c00beb95.jpg"
+                                alt="Syamala Ladies Tailor Emblem"
+                                onerror="this.onerror=null; this.src='https://placehold.co/160x160/FFFBF9/7A1632?text=Syamala';"
+                                class="w-20 h-20 rounded-2xl object-cover border border-gold-300 shrink-0"
+                            >
+                            <div>
+                                <span class="inline-block text-[11px] font-bold text-gold-700 bg-gold-50 border border-gold-200 px-2.5 py-0.5 rounded-full mb-1">
+                                    నమ్మకమైన కుట్టు సేవలు
+                                </span>
+                                <h2 class="font-heading-te text-xl sm:text-2xl text-maroon-700">
+                                    శ్యామల లేడీస్ టైలర్
+                                </h2>
+                                <p class="text-xs sm:text-sm text-ink-700 mt-0.5">
+                                    ఫోన్: <strong class="dynamic-phone-display text-ink-900">+91 63005 68966</strong>
+                                </p>
+                            </div>
+                        </div>
+
+                        <!-- Home Address Box -->
+                        <div class="bg-maroon-50/60 border border-maroon-100 rounded-2xl p-3.5 flex items-start gap-3">
+                            <div class="w-9 h-9 rounded-xl bg-white border border-gold-300 text-maroon-700 flex items-center justify-center shrink-0 mt-0.5">
+                                <i class="fa-solid fa-location-dot"></i>
+                            </div>
+                            <div class="text-xs sm:text-sm leading-relaxed">
+                                <div class="font-extrabold text-maroon-800">మా చిరునామా (Address):</div>
+                                <div class="font-semibold text-ink-900">వివర్స్ కాలనీ, రుస్తుంబాద, నరసాపూర్ - 534275</div>
+                                <div class="text-xs text-ink-500 font-medium">Vivars Colony, Rustumabada, Narsapur - 534275</div>
+                            </div>
+                        </div>
+
+                        <div class="bg-ivory-100 border border-gold-200 rounded-2xl p-3.5 space-y-2 text-xs sm:text-sm text-ink-700">
+                            <div class="flex items-center justify-between">
+                                <span class="font-semibold text-ink-900"><i class="fa-solid fa-check text-maroon-700 mr-1.5"></i> అమ్మగారు కుట్టిన ఫోటోలు:</span>
+                                <span id="hero-stitched-count" class="font-extrabold text-maroon-700">0</span>
+                            </div>
+                            <div class="flex items-center justify-between">
+                                <span class="font-semibold text-ink-900"><i class="fa-solid fa-calculator text-gold-600 mr-1.5"></i> కుట్టు బిల్లు లెక్క:</span>
+                                <a href="#billing-calculator" class="font-extrabold text-maroon-700 underline hover:text-maroon-800">కాలిక్యులేటర్ →</a>
+                            </div>
+                            <div class="flex items-center justify-between">
+                                <span class="font-semibold text-ink-900"><i class="fa-solid fa-ruler text-gold-600 mr-1.5"></i> కస్టమర్ కొలతల రికార్డు:</span>
+                                <a href="#measurements-book" class="font-extrabold text-maroon-700 underline hover:text-maroon-800">పుస్తకం తెరవండి →</a>
+                            </div>
+                        </div>
+
+                        <div class="grid grid-cols-2 gap-2.5">
+                            <a href="tel:+916300568966" class="dynamic-call-link inline-flex items-center justify-center gap-2 bg-maroon-700 hover:bg-maroon-800 text-white font-bold text-xs sm:text-sm py-2.5 px-4 rounded-xl transition">
+                                <i class="fa-solid fa-phone"></i>
+                                <span>ఫోన్ చేయండి</span>
+                            </a>
+                            <a href="https://wa.me/916300568966" target="_blank" rel="noopener noreferrer" class="dynamic-wa-general-link inline-flex items-center justify-center gap-2 bg-green-600 hover:bg-green-700 text-white font-bold text-xs sm:text-sm py-2.5 px-4 rounded-xl transition">
+                                <i class="fa-brands fa-whatsapp text-base"></i>
+                                <span>WhatsApp</span>
+                            </a>
+                        </div>
+                    </div>
+                </div>
+
+            </div>
+        </div>
+    </section>
+
+    <!-- =====================================================================
+         3. FILTERABLE STITCHING DESIGNS GALLERY (MEDIUM-SIZED IMAGES)
+         ===================================================================== -->
+    <section id="designs-gallery" class="bg-white py-12 sm:py-16 px-4 sm:px-6 lg:px-8 max-w-7xl mx-auto">
+        <div class="text-center max-w-3xl mx-auto mb-8">
+            <span class="inline-flex items-center gap-1.5 text-maroon-700 font-bold text-xs sm:text-sm bg-maroon-50 px-4 py-1.5 rounded-full border border-maroon-100">
+                <i class="fa-solid fa-scissors text-gold-600"></i> మా కుట్టు నమూనాలు & అమ్మగారు కుట్టినవి
+            </span>
+            <h2 class="font-heading-te text-2xl sm:text-4xl text-ink-900 mt-3 mb-2">
+                మేము కుట్టే బట్టల రకాలు & డిజైన్లు
+            </h2>
+            <p class="text-ink-700 text-sm sm:text-base">
+                చూడటానికి సులభంగా మీడియం సైజ్‌లో నమూనాలు ఇచ్చాము. ఫోటోపై క్లిక్ చేస్తే పెద్దదిగా కనిపిస్తుంది.
+            </p>
+        </div>
+
+        <!-- Dedicated Featured Designs Display (మా కుట్టు డిజైన్ల ప్రదర్శన) -->
+        <div id="featured-designs-showcase" class="mb-10 bg-ivory-100 border-2 border-gold-200 rounded-3xl p-4 sm:p-6 shadow-card">
+            <div class="flex flex-col sm:flex-row sm:items-center justify-between gap-2 mb-5 pb-3 border-b border-gold-200">
+                <div class="flex items-center gap-2.5">
+                    <span class="w-9 h-9 rounded-xl bg-maroon-700 text-gold-200 flex items-center justify-center text-sm shrink-0">
+                        <i class="fa-solid fa-star"></i>
+                    </span>
+                    <div>
+                        <h3 class="font-heading-te text-lg sm:text-2xl text-maroon-700 leading-tight">
+                            మా కుట్టు డిజైన్ల ప్రదర్శన
+                        </h3>
+                        <p class="text-[11px] sm:text-xs font-semibold text-ink-500">
+                            Featured Designs Display • ఫోటోపై క్లిక్ చేస్తే పెద్దదిగా చూడవచ్చు
+                        </p>
+                    </div>
+                </div>
+                <span class="self-start sm:self-auto text-xs font-bold text-gold-700 bg-white border border-gold-300 px-3 py-1 rounded-full">
+                    5 ప్రత్యేక నమూనాలు
+                </span>
+            </div>
+
+            <div id="featured-display-grid" class="grid grid-cols-1 sm:grid-cols-2 md:grid-cols-3 lg:grid-cols-5 gap-4">
+                <!-- Populated dynamically via JS -->
+            </div>
+        </div>
+
+        <!-- Sticky Category Filter Tabs -->
+        <div class="sticky top-16 sm:top-20 z-30 bg-white/95 backdrop-blur-md py-3 mb-6 border-y border-gold-200">
+            <div id="category-tabs" class="flex items-center sm:justify-center gap-2 overflow-x-auto no-scrollbar px-1 py-1">
+                <!-- Populated dynamically via JS -->
+            </div>
+        </div>
+
+        <!-- Active Category Summary Banner -->
+        <div id="category-info-banner" class="mb-6 bg-ivory-100 border border-gold-200 rounded-2xl p-4 flex flex-col sm:flex-row items-center justify-between gap-3">
+            <div class="flex items-center gap-3 text-center sm:text-left">
+                <div id="cat-banner-icon" class="w-10 h-10 rounded-xl bg-white border border-gold-300 text-maroon-700 flex items-center justify-center text-lg shrink-0 shadow-2xs">
+                    <i class="fa-solid fa-wand-magic-sparkles"></i>
+                </div>
+                <div>
+                    <h3 id="cat-banner-title" class="font-heading-te text-base sm:text-lg text-ink-900">అన్ని కుట్టు సేవలు</h3>
+                    <p id="cat-banner-desc" class="text-xs sm:text-sm text-ink-700">గర్ల్స్ వేర్, లెహంగాలు, ఆల్టరేషన్స్, సారీ ఫాల్ & పికో, ఇతర మహిళల దుస్తులు మరియు మరిన్ని</p>
+                </div>
+            </div>
+            <div class="text-xs sm:text-sm font-bold text-maroon-700 bg-white px-4 py-1.5 rounded-xl border border-gold-300 shrink-0 shadow-2xs">
+                మొత్తం డిజైన్లు: <span id="design-count" class="text-gold-700 text-base">0</span>
+            </div>
+        </div>
+
+        <!-- Medium-sized Responsive Designs Grid (4 columns on desktop) -->
+        <div id="designs-grid" class="grid grid-cols-1 sm:grid-cols-2 md:grid-cols-3 lg:grid-cols-4 gap-5">
+            <!-- Populated dynamically via JS -->
+        </div>
+    </section>
+
+    <!-- =====================================================================
+         4. MONEY / BILLING CALCULATOR (కుట్టు బిల్లు కాలిక్యులేటర్)
+         ===================================================================== -->
+    <section id="billing-calculator" class="bg-ivory-100 py-12 sm:py-16 px-4 sm:px-6 lg:px-8 border-t border-gold-200">
+        <div class="max-w-7xl mx-auto">
+            <div class="text-center max-w-3xl mx-auto mb-10">
+                <span class="inline-flex items-center gap-1.5 text-maroon-700 font-bold text-xs sm:text-sm bg-white px-4 py-1.5 rounded-full border border-gold-300 shadow-2xs">
+                    <i class="fa-solid fa-calculator text-gold-600"></i> కుట్టు బిల్లు కాలిక్యులేటర్ (Money Calculator)
+                </span>
+                <h2 class="font-heading-te text-2xl sm:text-4xl text-ink-900 mt-3 mb-2">
+                    డబ్బులు సులభంగా లెక్కించుకోండి
+                </h2>
+                <p class="text-ink-700 text-sm sm:text-base">
+                    కుట్టిన బట్టల రకం, సంఖ్య మరియు ధర వేస్తే మొత్తం బిల్లు, అడ్వాన్స్ మరియు ఇంకా ఇవ్వాల్సిన బాకీ (Balance) వెంటనే తెలుస్తుంది.
+                </p>
+            </div>
+
+            <div class="grid grid-cols-1 lg:grid-cols-12 gap-6 items-start">
+
+                <!-- Left 5 Columns: Add Item to Bill Form -->
+                <div class="lg:col-span-5 bg-white border border-gold-300 rounded-3xl p-5 sm:p-6 shadow-card space-y-5">
+                    <div class="flex items-center gap-3 pb-3 border-b border-gold-200">
+                        <span class="w-10 h-10 rounded-2xl bg-maroon-700 text-white flex items-center justify-center text-lg">
+                            <i class="fa-solid fa-plus"></i>
+                        </span>
+                        <div>
+                            <h3 class="font-heading-te text-xl text-ink-900">బిల్లులో జత చేయండి</h3>
+                            <p class="text-xs text-ink-500">కుట్టు పని పేరు, సంఖ్య & ధర నమోదు చేయండి</p>
+                        </div>
+                    </div>
+
+                    <!-- Customer Info for Bill -->
+                    <div class="grid grid-cols-1 sm:grid-cols-2 gap-3">
+                        <div>
+                            <label class="block text-xs font-bold text-ink-700 mb-1">కస్టమర్ పేరు</label>
+                            <input type="text" id="bill-customer-name" placeholder="ఉదా: లక్ష్మి గారు" class="w-full px-3 py-2 rounded-xl border border-gold-300 bg-ivory-50 text-ink-900 text-sm font-semibold focus:outline-none focus:ring-2 focus:ring-maroon-600">
+                        </div>
+                        <div>
+                            <label class="block text-xs font-bold text-ink-700 mb-1">కస్టమర్ ఫోన్</label>
+                            <input type="tel" id="bill-customer-phone" placeholder="98480 12345" class="w-full px-3 py-2 rounded-xl border border-gold-300 bg-ivory-50 text-ink-900 text-sm font-semibold focus:outline-none focus:ring-2 focus:ring-maroon-600">
+                        </div>
+                    </div>
+
+                    <!-- Quick Preset Buttons -->
+                    <div>
+                        <label class="block text-xs font-bold text-ink-700 mb-2">త్వరగా ఎంచుకోండి (Quick Select):</label>
+                        <div class="flex flex-wrap gap-1.5">
+                            <button type="button" onclick="setBillPreset('బ్లౌజ్ కుట్టు', 250)" class="text-xs font-bold bg-ivory-100 hover:bg-gold-100 text-ink-900 border border-gold-300 px-2.5 py-1.5 rounded-lg cursor-pointer transition">బ్లౌజ్ ₹250</button>
+                            <button type="button" onclick="setBillPreset('లైనింగ్ బ్లౌజ్', 450)" class="text-xs font-bold bg-ivory-100 hover:bg-gold-100 text-ink-900 border border-gold-300 px-2.5 py-1.5 rounded-lg cursor-pointer transition">లైనింగ్ బ్లౌజ్ ₹450</button>
+                            <button type="button" onclick="setBillPreset('డ్రెస్ / కుర్తీ', 500)" class="text-xs font-bold bg-ivory-100 hover:bg-gold-100 text-ink-900 border border-gold-300 px-2.5 py-1.5 rounded-lg cursor-pointer transition">డ్రెస్/కుర్తీ ₹500</button>
+                            <button type="button" onclick="setBillPreset('లెహంగా', 800)" class="text-xs font-bold bg-ivory-100 hover:bg-gold-100 text-ink-900 border border-gold-300 px-2.5 py-1.5 rounded-lg cursor-pointer transition">లెహంగా ₹800</button>
+                            <button type="button" onclick="setBillPreset('గర్ల్స్ ఫ్రాక్', 400)" class="text-xs font-bold bg-ivory-100 hover:bg-gold-100 text-ink-900 border border-gold-300 px-2.5 py-1.5 rounded-lg cursor-pointer transition">గర్ల్స్ ఫ్రాక్ ₹400</button>
+                            <button type="button" onclick="setBillPreset('సారీ ఫాల్ & పికో', 120)" class="text-xs font-bold bg-ivory-100 hover:bg-gold-100 text-ink-900 border border-gold-300 px-2.5 py-1.5 rounded-lg cursor-pointer transition">ఫాల్ & పికో ₹120</button>
+                            <button type="button" onclick="setBillPreset('ఆల్టరేషన్', 100)" class="text-xs font-bold bg-ivory-100 hover:bg-gold-100 text-ink-900 border border-gold-300 px-2.5 py-1.5 rounded-lg cursor-pointer transition">ఆల్టరేషన్ ₹100</button>
+                        </div>
+                    </div>
+
+                    <!-- Item Entry Form -->
+                    <form onsubmit="addBillItem(event)" class="space-y-3 bg-ivory-100 border border-gold-200 rounded-2xl p-4">
+                        <div>
+                            <label class="block text-xs font-bold text-ink-700 mb-1">కుట్టు పని / బట్ట పేరు *</label>
+                            <input type="text" id="bill-item-name" required placeholder="ఉదా: పట్టు బ్లౌజ్ బోట్ నెక్" class="w-full px-3 py-2.5 rounded-xl border border-gold-300 bg-white text-ink-900 text-sm font-semibold focus:outline-none focus:ring-2 focus:ring-maroon-600">
+                        </div>
+                        <div class="grid grid-cols-2 gap-3">
+                            <div>
+                                <label class="block text-xs font-bold text-ink-700 mb-1">సంఖ్య (Qty) *</label>
+                                <input type="number" id="bill-item-qty" min="1" value="1" required class="w-full px-3 py-2.5 rounded-xl border border-gold-300 bg-white text-ink-900 text-sm font-bold focus:outline-none focus:ring-2 focus:ring-maroon-600">
+                            </div>
+                            <div>
+                                <label class="block text-xs font-bold text-ink-700 mb-1">ధర (₹ Price) *</label>
+                                <input type="number" id="bill-item-price" min="0" step="1" required placeholder="450" class="w-full px-3 py-2.5 rounded-xl border border-gold-300 bg-white text-ink-900 text-sm font-bold focus:outline-none focus:ring-2 focus:ring-maroon-600">
+                            </div>
+                        </div>
+                        <button type="submit" class="w-full bg-maroon-700 hover:bg-maroon-800 text-white font-extrabold text-sm py-3 rounded-xl shadow-soft transition cursor-pointer flex items-center justify-center gap-2">
+                            <i class="fa-solid fa-plus-circle text-gold-200"></i>
+                            <span>+ బిల్లులో జత చేయండి (Add Item)</span>
+                        </button>
+                    </form>
+                </div>
+
+                <!-- Right 7 Columns: Live Bill Table & Totals -->
+                <div class="lg:col-span-7 bg-white border border-gold-300 rounded-3xl p-5 sm:p-6 shadow-card space-y-5">
+                    <div class="flex flex-wrap items-center justify-between gap-2 pb-3 border-b border-gold-200">
+                        <div>
+                            <h3 class="font-heading-te text-xl text-ink-900">కుట్టు బిల్లు వివరాలు</h3>
+                            <p class="text-xs text-ink-500">మొత్తం ఐటెమ్స్: <span id="bill-item-count" class="font-bold text-maroon-700">0</span></p>
+                        </div>
+                        <button type="button" onclick="clearBill()" class="text-xs font-bold text-maroon-700 bg-maroon-50 hover:bg-maroon-100 border border-maroon-200 px-3 py-1.5 rounded-xl cursor-pointer transition">
+                            <i class="fa-solid fa-trash-can mr-1"></i> బిల్లు క్లియర్ చేయండి
+                        </button>
+                    </div>
+
+                    <!-- Bill Table -->
+                    <div class="overflow-x-auto border border-gold-200 rounded-2xl">
+                        <table class="w-full text-left border-collapse">
+                            <thead>
+                                <tr class="bg-ivory-100 text-ink-700 text-xs font-extrabold border-b border-gold-200">
+                                    <th class="px-3.5 py-2.5">కుట్టు పని</th>
+                                    <th class="px-3 py-2.5 text-center">సంఖ్య</th>
+                                    <th class="px-3 py-2.5 text-right">ధర (₹)</th>
+                                    <th class="px-3.5 py-2.5 text-right">మొత్తం (₹)</th>
+                                    <th class="px-2 py-2.5 text-center">తీసివేయి</th>
+                                </tr>
+                            </thead>
+                            <tbody id="bill-table-body" class="divide-y divide-gold-100 text-sm">
+                                <!-- Populated via JS -->
+                            </tbody>
+                        </table>
+                    </div>
+
+                    <!-- Calculation Summary -->
+                    <div class="grid grid-cols-1 sm:grid-cols-2 gap-4 bg-ivory-100 border border-gold-200 rounded-2xl p-4">
+                        <div class="space-y-3">
+                            <div>
+                                <label class="block text-xs font-bold text-ink-700 mb-1">తగ్గింపు (Discount ₹)</label>
+                                <input type="number" id="bill-discount" min="0" value="0" oninput="renderBill()" class="w-full px-3 py-2 rounded-xl border border-gold-300 bg-white text-ink-900 text-sm font-bold focus:outline-none focus:ring-2 focus:ring-maroon-600">
+                            </div>
+                            <div>
+                                <label class="block text-xs font-bold text-ink-700 mb-1">అడ్వాన్స్ కట్టినది (Advance Paid ₹)</label>
+                                <input type="number" id="bill-advance" min="0" value="0" oninput="renderBill()" class="w-full px-3 py-2 rounded-xl border border-gold-300 bg-white text-ink-900 text-sm font-bold focus:outline-none focus:ring-2 focus:ring-maroon-600">
+                            </div>
+                        </div>
+
+                        <div class="bg-white border border-gold-200 rounded-2xl p-4 flex flex-col justify-between space-y-2 text-sm">
+                            <div class="flex justify-between text-ink-700 font-semibold">
+                                <span>మొత్తం (Subtotal):</span>
+                                <span id="bill-subtotal">₹0</span>
+                            </div>
+                            <div class="flex justify-between text-green-700 font-semibold">
+                                <span>తగ్గింపు (Discount):</span>
+                                <span id="bill-discount-display">- ₹0</span>
+                            </div>
+                            <div class="flex justify-between text-ink-900 font-extrabold border-t border-gold-200 pt-2">
+                                <span>నికర మొత్తం (Net Total):</span>
+                                <span id="bill-net-total">₹0</span>
+                            </div>
+                            <div class="flex justify-between text-ink-700 font-semibold">
+                                <span>అడ్వాన్స్ (Advance):</span>
+                                <span id="bill-advance-display">- ₹0</span>
+                            </div>
+                            <div class="flex justify-between items-center bg-maroon-50 border border-maroon-100 rounded-xl px-3 py-2 mt-1">
+                                <span class="font-extrabold text-maroon-800 text-xs sm:text-sm">ఇంకా ఇవ్వాల్సిన బాకీ:</span>
+                                <span id="bill-balance" class="font-extrabold text-maroon-700 text-lg">₹0</span>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Actions: Print & WhatsApp Bill -->
+                    <div class="grid grid-cols-1 sm:grid-cols-2 gap-3">
+                        <button type="button" onclick="printBillSlip()" class="inline-flex items-center justify-center gap-2 bg-ivory-100 hover:bg-gold-50 text-maroon-700 border-2 border-gold-400 font-extrabold text-sm py-3 px-4 rounded-xl transition cursor-pointer">
+                            <i class="fa-solid fa-print text-gold-600"></i>
+                            <span>బిల్లు ప్రింట్ తీయండి</span>
+                        </button>
+                        <button type="button" onclick="sendBillWhatsapp()" class="inline-flex items-center justify-center gap-2 bg-green-600 hover:bg-green-700 text-white font-extrabold text-sm py-3 px-4 rounded-xl transition cursor-pointer">
+                            <i class="fa-brands fa-whatsapp text-lg"></i>
+                            <span>WhatsApp లో బిల్లు పంపండి</span>
+                        </button>
+                    </div>
+                </div>
+
+            </div>
+        </div>
+    </section>
+
+    <!-- =====================================================================
+         5. CUSTOMER MEASUREMENTS BOOK (కస్టమర్ కొలతల పుస్తకం)
+         ===================================================================== -->
+    <section id="measurements-book" class="bg-white py-12 sm:py-16 px-4 sm:px-6 lg:px-8 border-t border-gold-200">
+        <div class="max-w-7xl mx-auto">
+            <div class="text-center max-w-3xl mx-auto mb-10">
+                <span class="inline-flex items-center gap-1.5 text-maroon-700 font-bold text-xs sm:text-sm bg-maroon-50 px-4 py-1.5 rounded-full border border-maroon-100 shadow-2xs">
+                    <i class="fa-solid fa-ruler-combined text-gold-600"></i> కస్టమర్ కొలతల పుస్తకం (Measurements Book)
+                </span>
+                <h2 class="font-heading-te text-2xl sm:text-4xl text-ink-900 mt-3 mb-2">
+                    కస్టమర్ కొలతలు రాసుకోండి & భద్రపరచండి
+                </h2>
+                <p class="text-ink-700 text-sm sm:text-base">
+                    కస్టమర్ వచ్చినప్పుడు వారి బ్లౌజ్, డ్రెస్, లెహంగా లేదా ప్యాంట్ కొలతలను (అంగుళాల్లో) ఇక్కడ సులభంగా రాసుకోవచ్చు, తర్వాత వెతకవచ్చు, ప్రింట్ తీయవచ్చు లేదా WhatsApp లో పంపవచ్చు.
+                </p>
+            </div>
+
+            <div class="grid grid-cols-1 lg:grid-cols-12 gap-8 items-start">
+
+                <!-- Left 7 Columns: Measurement Entry Form -->
+                <form id="measurement-form" onsubmit="saveMeasurement(event)" class="lg:col-span-7 bg-ivory-100 border border-gold-300 rounded-3xl p-5 sm:p-7 shadow-card space-y-5">
+                    <input type="hidden" id="m-edit-id" value="">
+
+                    <div class="flex flex-wrap items-center justify-between gap-2 pb-4 border-b border-gold-200">
+                        <div class="flex items-center gap-3">
+                            <span class="w-10 h-10 rounded-2xl bg-maroon-700 text-white flex items-center justify-center text-lg">
+                                <i class="fa-solid fa-pen-ruler"></i>
+                            </span>
+                            <div>
+                                <h3 id="m-form-title" class="font-heading-te text-xl text-ink-900">కొత్త కస్టమర్ కొలతలు</h3>
+                                <p class="text-xs text-ink-500">అన్ని కొలతలు అంగుళాల్లో (Inches) నమోదు చేయండి</p>
+                            </div>
+                        </div>
+                        <button type="button" onclick="resetMeasurementForm()" class="text-xs font-bold text-maroon-700 bg-white hover:bg-maroon-50 border border-maroon-200 px-3 py-1.5 rounded-xl cursor-pointer transition">
+                            <i class="fa-solid fa-eraser mr-1"></i> క్లియర్ చేయండి
+                        </button>
+                    </div>
+
+                    <!-- Customer Basic Details -->
+                    <div class="grid grid-cols-1 sm:grid-cols-3 gap-3.5">
+                        <div>
+                            <label class="block text-xs font-bold text-ink-700 mb-1">కస్టమర్ పేరు *</label>
+                            <input type="text" id="m-name" required placeholder="ఉదా: పద్మ గారు" class="w-full px-3.5 py-2.5 rounded-xl border border-gold-300 bg-white text-ink-900 text-sm font-semibold focus:outline-none focus:ring-2 focus:ring-maroon-600">
+                        </div>
+                        <div>
+                            <label class="block text-xs font-bold text-ink-700 mb-1">ఫోన్ నంబర్</label>
+                            <input type="tel" id="m-phone" placeholder="98480 12345" class="w-full px-3.5 py-2.5 rounded-xl border border-gold-300 bg-white text-ink-900 text-sm font-semibold focus:outline-none focus:ring-2 focus:ring-maroon-600">
+                        </div>
+                        <div>
+                            <label class="block text-xs font-bold text-ink-700 mb-1">డెలివరీ తేదీ</label>
+                            <input type="date" id="m-delivery" class="w-full px-3.5 py-2.5 rounded-xl border border-gold-300 bg-white text-ink-900 text-sm font-semibold focus:outline-none focus:ring-2 focus:ring-maroon-600">
+                        </div>
+                    </div>
+
+                    <div>
+                        <label class="block text-xs font-bold text-ink-700 mb-1">దుస్తువు రకం / డిజైన్ వివరాలు</label>
+                        <input type="text" id="m-garment" placeholder="ఉదా: పట్టు బ్లౌజ్ బోట్ నెక్, లెహంగా, కుర్తీ + ప్యాంట్" class="w-full px-3.5 py-2.5 rounded-xl border border-gold-300 bg-white text-ink-900 text-sm font-semibold focus:outline-none focus:ring-2 focus:ring-maroon-600">
+                    </div>
+
+                    <!-- Blouse & Top Measurements (Inches) -->
+                    <div class="bg-white border border-gold-200 rounded-2xl p-4 space-y-3">
+                        <h4 class="text-xs font-extrabold uppercase tracking-wider text-maroon-700">
+                            బ్లౌజ్ / టాప్ కొలతలు (అంగుళాల్లో)
+                        </h4>
+                        <div class="grid grid-cols-2 sm:grid-cols-3 gap-3">
+                            <div>
+                                <label class="block text-xs font-bold text-ink-700 mb-1">పొడవు (Length)</label>
+                                <input type="text" id="m-length" placeholder="ఉదా: 14.5" class="w-full px-3 py-2 rounded-xl border border-gold-300 bg-ivory-50 text-ink-900 text-sm font-bold focus:outline-none focus:ring-2 focus:ring-maroon-600">
+                            </div>
+                            <div>
+                                <label class="block text-xs font-bold text-ink-700 mb-1">ఛాతీ (Chest)</label>
+                                <input type="text" id="m-chest" placeholder="ఉదా: 36" class="w-full px-3 py-2 rounded-xl border border-gold-300 bg-ivory-50 text-ink-900 text-sm font-bold focus:outline-none focus:ring-2 focus:ring-maroon-600">
+                            </div>
+                            <div>
+                                <label class="block text-xs font-bold text-ink-700 mb-1">నడుము (Waist)</label>
+                                <input type="text" id="m-waist" placeholder="ఉదా: 30" class="w-full px-3 py-2 rounded-xl border border-gold-300 bg-ivory-50 text-ink-900 text-sm font-bold focus:outline-none focus:ring-2 focus:ring-maroon-600">
+                            </div>
+                            <div>
+                                <label class="block text-xs font-bold text-ink-700 mb-1">భుజం (Shoulder)</label>
+                                <input type="text" id="m-shoulder" placeholder="ఉదా: 14" class="w-full px-3 py-2 rounded-xl border border-gold-300 bg-ivory-50 text-ink-900 text-sm font-bold focus:outline-none focus:ring-2 focus:ring-maroon-600">
+                            </div>
+                            <div>
+                                <label class="block text-xs font-bold text-ink-700 mb-1">చేతి పొడవు (Sleeve Len)</label>
+                                <input type="text" id="m-sleeve-len" placeholder="ఉదా: 10" class="w-full px-3 py-2 rounded-xl border border-gold-300 bg-ivory-50 text-ink-900 text-sm font-bold focus:outline-none focus:ring-2 focus:ring-maroon-600">
+                            </div>
+                            <div>
+                                <label class="block text-xs font-bold text-ink-700 mb-1">చేతి లూజ్ (Arm Round)</label>
+                                <input type="text" id="m-sleeve-round" placeholder="ఉదా: 11.5" class="w-full px-3 py-2 rounded-xl border border-gold-300 bg-ivory-50 text-ink-900 text-sm font-bold focus:outline-none focus:ring-2 focus:ring-maroon-600">
+                            </div>
+                            <div>
+                                <label class="block text-xs font-bold text-ink-700 mb-1">ముందు మెడ (Front Neck)</label>
+                                <input type="text" id="m-front-neck" placeholder="ఉదా: 6.5" class="w-full px-3 py-2 rounded-xl border border-gold-300 bg-ivory-50 text-ink-900 text-sm font-bold focus:outline-none focus:ring-2 focus:ring-maroon-600">
+                            </div>
+                            <div>
+                                <label class="block text-xs font-bold text-ink-700 mb-1">వెనుక మెడ (Back Neck)</label>
+                                <input type="text" id="m-back-neck" placeholder="ఉదా: 9.5" class="w-full px-3 py-2 rounded-xl border border-gold-300 bg-ivory-50 text-ink-900 text-sm font-bold focus:outline-none focus:ring-2 focus:ring-maroon-600">
+                            </div>
+                            <div>
+                                <label class="block text-xs font-bold text-ink-700 mb-1">ఫుల్ పొడవు (Full / Gown)</label>
+                                <input type="text" id="m-full-len" placeholder="ఉదా: 42 / 52" class="w-full px-3 py-2 rounded-xl border border-gold-300 bg-ivory-50 text-ink-900 text-sm font-bold focus:outline-none focus:ring-2 focus:ring-maroon-600">
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Lower / Lehenga / Pant Measurements -->
+                    <div class="bg-white border border-gold-200 rounded-2xl p-4 space-y-3">
+                        <h4 class="text-xs font-extrabold uppercase tracking-wider text-gold-700">
+                            డ్రెస్ / లెహంగా / ప్యాంట్ కొలతలు (అంగుళాల్లో)
+                        </h4>
+                        <div class="grid grid-cols-1 sm:grid-cols-2 gap-3">
+                            <div>
+                                <label class="block text-xs font-bold text-ink-700 mb-1">హిప్ / సీట్ (Hip / Seat)</label>
+                                <input type="text" id="m-hip" placeholder="ఉదా: 39" class="w-full px-3 py-2 rounded-xl border border-gold-300 bg-ivory-50 text-ink-900 text-sm font-bold focus:outline-none focus:ring-2 focus:ring-maroon-600">
+                            </div>
+                            <div>
+                                <label class="block text-xs font-bold text-ink-700 mb-1">ప్యాంట్ / లెహంగా పొడవు</label>
+                                <input type="text" id="m-bottom-len" placeholder="ఉదా: 38" class="w-full px-3 py-2 rounded-xl border border-gold-300 bg-ivory-50 text-ink-900 text-sm font-bold focus:outline-none focus:ring-2 focus:ring-maroon-600">
+                            </div>
+                        </div>
+                    </div>
+
+                    <div>
+                        <label class="block text-xs font-bold text-ink-700 mb-1">ప్రత్యేక సూచనలు / నోట్స్</label>
+                        <textarea id="m-notes" rows="2" placeholder="ఉదా: లూజ్ కొంచెం తక్కువగా, పైపింగ్ గోల్డ్, డోరీ టాసెల్స్ పెట్టాలి..." class="w-full px-3.5 py-2.5 rounded-xl border border-gold-300 bg-white text-ink-900 text-sm font-medium focus:outline-none focus:ring-2 focus:ring-maroon-600"></textarea>
+                    </div>
+
+                    <button type="submit" class="w-full bg-maroon-700 hover:bg-maroon-800 text-white font-extrabold text-sm sm:text-base py-3.5 px-6 rounded-2xl shadow-soft transition cursor-pointer flex items-center justify-center gap-2">
+                        <i class="fa-solid fa-bookmark text-gold-200"></i>
+                        <span id="m-submit-label">కొలతలు సేవ్ చేయండి</span>
+                    </button>
+                </form>
+
+                <!-- Right 5 Columns: Saved Customer Measurements List -->
+                <div class="lg:col-span-5 bg-ivory-100 border border-gold-300 rounded-3xl p-5 sm:p-6 shadow-card flex flex-col">
+                    <div class="flex items-center justify-between pb-3 mb-4 border-b border-gold-200">
+                        <div>
+                            <h3 class="font-heading-te text-xl text-ink-900">సేవ్ చేసిన కొలతలు</h3>
+                            <p class="text-xs text-ink-500">మొత్తం రికార్డులు: <span id="saved-m-count" class="font-bold text-maroon-700">0</span></p>
+                        </div>
+                        <span class="w-9 h-9 rounded-full bg-white text-maroon-700 border border-gold-300 flex items-center justify-center text-sm">
+                            <i class="fa-solid fa-address-book"></i>
+                        </span>
+                    </div>
+
+                    <!-- Search Box -->
+                    <div class="relative mb-4">
+                        <i class="fa-solid fa-magnifying-glass text-ink-500 absolute left-3.5 top-1/2 -translate-y-1/2 text-sm"></i>
+                        <input
+                            type="text"
+                            id="m-search"
+                            oninput="renderSavedMeasurements()"
+                            placeholder="పేరు లేదా ఫోన్ నంబర్‌తో వెతకండి..."
+                            class="w-full pl-10 pr-4 py-2.5 rounded-xl border border-gold-300 bg-white text-ink-900 text-sm font-semibold focus:outline-none focus:ring-2 focus:ring-maroon-600"
+                        >
+                    </div>
+
+                    <div id="saved-measurements-list" class="space-y-3 max-h-[620px] overflow-y-auto pr-1">
+                        <!-- Populated via JS -->
+                    </div>
+                </div>
+
+            </div>
+        </div>
+    </section>
+
+    <!-- Hidden Printable Slip Area (used for both Measurements & Bill) -->
+    <div id="print-slip-area" class="hidden"></div>
+
+    <!-- =====================================================================
+         6. CONTACT & FOOTER SECTION (WITH HOME ADDRESS)
+         ===================================================================== -->
+    <section id="contact-section" class="bg-ivory-100 py-12 sm:py-14 px-4 sm:px-6 lg:px-8 border-t border-gold-200">
+        <div class="max-w-5xl mx-auto bg-white border-2 border-gold-200 rounded-3xl p-6 sm:p-10 text-center shadow-card space-y-5">
+            <span class="inline-block text-xs sm:text-sm font-bold text-maroon-700 bg-maroon-50 border border-maroon-100 px-4 py-1 rounded-full">
+                సంప్రదించండి & మా చిరునామా
+            </span>
+            <h2 class="font-heading-te text-2xl sm:text-3xl text-ink-900">
+                మీ బట్టలు కుట్టించడానికి ఇప్పుడే సంప్రదించండి
+            </h2>
+
+            <!-- Address Highlight Card -->
+            <div class="max-w-xl mx-auto bg-ivory-100 border border-gold-300 rounded-2xl p-4 flex flex-col sm:flex-row items-center justify-center gap-3 text-center sm:text-left">
+                <div class="w-11 h-11 rounded-2xl bg-maroon-700 text-gold-200 flex items-center justify-center text-lg shrink-0">
+                    <i class="fa-solid fa-location-dot"></i>
+                </div>
+                <div>
+                    <div class="text-sm sm:text-base font-extrabold text-ink-900">వివర్స్ కాలనీ, రుస్తుంబాద, నరసాపూర్ - 534275</div>
+                    <div class="text-xs sm:text-sm font-semibold text-maroon-700">Vivars Colony, Rustumabada, Narsapur - 534275</div>
+                </div>
+            </div>
+
+            <div class="flex flex-wrap items-center justify-center gap-3 pt-1">
+                <a href="tel:+916300568966" class="dynamic-call-link inline-flex items-center gap-2 bg-maroon-700 hover:bg-maroon-800 text-white font-extrabold text-sm px-6 py-3.5 rounded-2xl shadow-soft transition">
+                    <i class="fa-solid fa-phone-volume text-gold-200"></i>
+                    <span>ఫోన్ చేయండి (<span class="dynamic-phone-display">+91 63005 68966</span>)</span>
+                </a>
+                <a href="https://wa.me/916300568966" target="_blank" rel="noopener noreferrer" class="dynamic-wa-general-link inline-flex items-center gap-2 bg-green-600 hover:bg-green-700 text-white font-extrabold text-sm px-6 py-3.5 rounded-2xl transition">
+                    <i class="fa-brands fa-whatsapp text-lg"></i>
+                    <span>WhatsApp లో మాట్లాడండి</span>
+                </a>
+                <button type="button" onclick="openPhoneModal()" class="inline-flex items-center gap-2 bg-ivory-100 hover:bg-gold-50 text-maroon-700 border border-gold-400 font-bold text-sm px-5 py-3.5 rounded-2xl transition cursor-pointer">
+                    <i class="fa-solid fa-pen-to-square text-gold-600"></i>
+                    <span>నంబర్ మార్చండి</span>
+                </button>
+            </div>
+        </div>
+    </section>
+
+    <footer class="bg-white text-ink-700 border-t border-gold-200 pt-10 pb-24 sm:pb-12 px-4">
+        <div class="max-w-7xl mx-auto text-center space-y-2.5">
+            <div class="flex items-center justify-center gap-3">
+                <img
+                    src="https://i.pinimg.com/736x/b0/28/af/b028af0d333a6a4af484f305c00beb95.jpg"
+                    alt="Syamala Ladies Tailor"
+                    onerror="this.onerror=null; this.src='https://placehold.co/80x80/FFFBF9/7A1632?text=SLT';"
+                    class="w-10 h-10 rounded-full object-cover border border-gold-300"
+                >
+                <span class="font-heading-te text-xl text-maroon-700">Syamala Ladies Tailor (శ్యామల లేడీస్ టైలర్)</span>
+            </div>
+            <p class="text-xs sm:text-sm font-bold text-ink-900">
+                <i class="fa-solid fa-location-dot text-maroon-700 mr-1"></i>
+                వివర్స్ కాలనీ, రుస్తుంబాద, నరసాపూర్ - 534275 (Vivars Colony, Rustumabada, Narsapur - 534275)
+            </p>
+            <p class="text-xs sm:text-sm text-ink-700">
+                గర్ల్స్ వేర్ • లెహంగాలు • ఆల్టరేషన్స్ • సారీ ఫాల్ & పికో • ఇతర మహిళల దుస్తులు • బ్లౌజ్ డిజైన్లు • డ్రెస్సులు & కుర్తీలు
+            </p>
+            <p class="text-xs text-ink-500">
+                ఫోన్ / WhatsApp: <span class="dynamic-phone-display font-bold text-maroon-700">+91 63005 68966</span> • © <span id="year"></span> Syamala Ladies Tailor
+            </p>
+        </div>
+    </footer>
+
+    <!-- Mobile Bottom Quick Call / WhatsApp Bar -->
+    <div class="sm:hidden fixed bottom-0 inset-x-0 z-40 bg-white/95 backdrop-blur-md border-t border-gold-300 px-3 py-2 flex items-center gap-2 shadow-lg">
+        <a href="tel:+916300568966" class="dynamic-call-link flex-1 inline-flex items-center justify-center gap-2 bg-maroon-700 text-white font-extrabold text-xs py-3 rounded-xl">
+            <i class="fa-solid fa-phone"></i>
+            <span>ఫోన్ చేయండి</span>
+        </a>
+        <a href="https://wa.me/916300568966" target="_blank" rel="noopener noreferrer" class="dynamic-wa-general-link flex-1 inline-flex items-center justify-center gap-2 bg-green-600 text-white font-extrabold text-xs py-3 rounded-xl">
+            <i class="fa-brands fa-whatsapp text-base"></i>
+            <span>WhatsApp</span>
+        </a>
+    </div>
+
+    <!-- =====================================================================
+         MODALS: PHONE NUMBER EDITOR, PHOTO UPLOADER & LIGHTBOX PREVIEW
+         ===================================================================== -->
+
+    <!-- 1. Phone Number Modal -->
+    <div id="phone-modal" class="fixed inset-0 z-50 hidden bg-ink-900/60 backdrop-blur-xs items-center justify-center p-4" onclick="if(event.target===this) closePhoneModal()">
+        <div class="bg-white border-2 border-gold-300 rounded-3xl max-w-md w-full p-6 shadow-2xl space-y-4">
+            <div class="flex items-center justify-between border-b border-gold-200 pb-3">
+                <h3 class="font-heading-te text-xl text-maroon-700">ఫోన్ నంబర్ మార్చండి</h3>
+                <button type="button" onclick="closePhoneModal()" class="w-8 h-8 rounded-full bg-ivory-100 hover:bg-maroon-50 text-ink-700 hover:text-maroon-700 flex items-center justify-center cursor-pointer">
+                    <i class="fa-solid fa-xmark"></i>
+                </button>
+            </div>
+            <p class="text-xs sm:text-sm text-ink-700">
+                మీ అమ్మగారి 10 అంకెల ఫోన్ నంబర్ నమోదు చేయండి. వెబ్‌సైట్‌లోని అన్ని కాల్ మరియు WhatsApp బటన్లు ఈ నంబర్‌కు మారిపోతాయి.
+            </p>
+            <form onsubmit="savePhoneNumber(event)" class="space-y-4">
+                <div>
+                    <label class="block text-xs font-bold text-ink-700 mb-1">10 అంకెల ఫోన్ నంబర్</label>
+                    <input
+                        type="tel"
+                        id="phone-input"
+                        maxlength="15"
+                        required
+                        placeholder="6300568966"
+                        class="w-full px-4 py-3 rounded-xl border border-gold-300 bg-ivory-50 text-ink-900 font-bold text-base focus:outline-none focus:ring-2 focus:ring-maroon-600"
+                    >
+                </div>
+                <div class="flex justify-end gap-2">
+                    <button type="button" onclick="closePhoneModal()" class="px-4 py-2.5 rounded-xl border border-gold-300 text-ink-700 font-bold text-xs sm:text-sm cursor-pointer">
+                        రద్దు చేయండి
+                    </button>
+                    <button type="submit" class="px-5 py-2.5 rounded-xl bg-maroon-700 hover:bg-maroon-800 text-white font-extrabold text-xs sm:text-sm cursor-pointer">
+                        సేవ్ చేయండి
+                    </button>
+                </div>
+            </form>
+        </div>
+    </div>
+
+    <!-- 2. Upload Stitched Photos Modal -->
+    <div id="upload-modal" class="fixed inset-0 z-50 hidden bg-ink-900/60 backdrop-blur-xs items-center justify-center p-4" onclick="if(event.target===this) closeUploadModal()">
+        <div class="bg-white border-2 border-gold-300 rounded-3xl max-w-lg w-full p-6 shadow-2xl space-y-4 max-h-[90vh] overflow-y-auto">
+            <div class="flex items-center justify-between border-b border-gold-200 pb-3">
+                <div>
+                    <h3 class="font-heading-te text-xl text-maroon-700">అమ్మగారు కుట్టిన ఫోటోలు జత చేయండి</h3>
+                    <p class="text-xs text-ink-500">గ్యాలరీ లేదా కెమెరా నుండి ఫోటోలు ఎంచుకోండి</p>
+                </div>
+                <button type="button" onclick="closeUploadModal()" class="w-8 h-8 rounded-full bg-ivory-100 hover:bg-maroon-50 text-ink-700 hover:text-maroon-700 flex items-center justify-center cursor-pointer">
+                    <i class="fa-solid fa-xmark"></i>
+                </button>
+            </div>
+
+            <form id="upload-photo-form" onsubmit="handlePhotoUpload(event)" class="space-y-4">
+                <div>
+                    <label class="block text-xs font-bold text-ink-700 mb-1">విభాగం ఎంచుకోండి (Category) *</label>
+                    <select id="upload-category" required class="w-full px-3.5 py-2.5 rounded-xl border border-gold-300 bg-ivory-50 text-ink-900 text-sm font-bold focus:outline-none focus:ring-2 focus:ring-maroon-600">
+                        <option value="బ్లౌజ్ డిజైన్లు">బ్లౌజ్ డిజైన్లు</option>
+                        <option value="డ్రెస్సులు & కుర్తీలు">డ్రెస్సులు & కుర్తీలు</option>
+                        <option value="గర్ల్స్ వేర్">గర్ల్స్ వేర్</option>
+                        <option value="లెహంగాలు">లెహంగాలు</option>
+                        <option value="ఆల్టరేషన్స్">ఆల్టరేషన్స్</option>
+                        <option value="సారీ ఫాల్ & పికో">సారీ ఫాల్ & పికో</option>
+                        <option value="ఇతర మహిళల దుస్తులు">ఇతర మహిళల దుస్తులు</option>
+                    </select>
+                </div>
+
+                <div>
+                    <label class="block text-xs font-bold text-ink-700 mb-1">డిజైన్ / కుట్టు పని పేరు *</label>
+                    <input type="text" id="upload-title" required placeholder="ఉదా: పట్టు బ్లౌజ్ గోల్డ్ బోర్డర్" class="w-full px-3.5 py-2.5 rounded-xl border border-gold-300 bg-ivory-50 text-ink-900 text-sm font-semibold focus:outline-none focus:ring-2 focus:ring-maroon-600">
+                </div>
+
+                <div>
+                    <label class="block text-xs font-bold text-ink-700 mb-1">వివరాలు (ఐచ్ఛికం)</label>
+                    <input type="text" id="upload-desc" placeholder="ఉదా: అమ్మగారు స్వయంగా కుట్టిన పర్ఫెక్ట్ ఫిట్టింగ్ డిజైన్" class="w-full px-3.5 py-2.5 rounded-xl border border-gold-300 bg-ivory-50 text-ink-900 text-sm font-medium focus:outline-none focus:ring-2 focus:ring-maroon-600">
+                </div>
+
+                <div>
+                    <label class="block text-xs font-bold text-ink-700 mb-1">ఫోటోలు ఎంచుకోండి (ఒకటి లేదా అంతకంటే ఎక్కువ) *</label>
+                    <label class="flex flex-col items-center justify-center border-2 border-dashed border-gold-400 bg-ivory-100 hover:bg-gold-50 rounded-2xl p-5 text-center cursor-pointer transition">
+                        <i class="fa-solid fa-cloud-arrow-up text-2xl text-maroon-700 mb-1.5"></i>
+                        <span class="text-xs sm:text-sm font-bold text-ink-900">ఫోటోలను ఎంచుకోవడానికి ఇక్కడ నొక్కండి</span>
+                        <span class="text-[11px] text-ink-500 mt-0.5">ఫోటోలు ఆటోమేటిక్‌గా కంప్రెస్ చేసి సేవ్ చేయబడతాయి</span>
+                        <input type="file" id="upload-file-input" accept="image/*" multiple required onchange="previewSelectedFiles(this.files)" class="hidden">
+                    </label>
+                    <div id="upload-preview-strip" class="grid grid-cols-3 gap-2 mt-3"></div>
+                </div>
+
+                <div class="flex justify-end gap-2 pt-2">
+                    <button type="button" onclick="closeUploadModal()" class="px-4 py-2.5 rounded-xl border border-gold-300 text-ink-700 font-bold text-xs sm:text-sm cursor-pointer">
+                        రద్దు చేయండి
+                    </button>
+                    <button type="submit" id="upload-submit-btn" class="px-5 py-2.5 rounded-xl bg-maroon-700 hover:bg-maroon-800 text-white font-extrabold text-xs sm:text-sm cursor-pointer">
+                        గ్యాలరీలో సేవ్ చేయండి
+                    </button>
+                </div>
+            </form>
+        </div>
+    </div>
+
+    <!-- 3. Lightbox Image Zoom & Direct Inquiry Modal -->
+    <div id="lightbox-modal" class="fixed inset-0 z-50 hidden bg-ink-900/80 backdrop-blur-xs items-center justify-center p-4" onclick="if(event.target===this) closeLightbox()">
+        <div class="bg-white border-2 border-gold-300 rounded-3xl max-w-2xl w-full overflow-hidden shadow-2xl">
+            <div class="flex items-center justify-between px-5 py-3.5 border-b border-gold-200 bg-ivory-100">
+                <div class="min-w-0">
+                    <span id="lb-category" class="text-[11px] font-bold text-gold-700 uppercase tracking-wider block"></span>
+                    <h3 id="lb-title" class="font-heading-te text-lg sm:text-xl text-ink-900 truncate"></h3>
+                </div>
+                <button type="button" onclick="closeLightbox()" class="w-9 h-9 rounded-full bg-white hover:bg-maroon-50 border border-gold-200 text-ink-700 hover:text-maroon-700 flex items-center justify-center shrink-0 cursor-pointer">
+                    <i class="fa-solid fa-xmark"></i>
+                </button>
+            </div>
+
+            <div class="bg-ivory-50 flex items-center justify-center max-h-[60vh] overflow-hidden p-3">
+                <img id="lb-img" src="" alt="" onerror="this.onerror=null; this.src='https://placehold.co/600x450/FFFBF9/7A1632?text=Syamala+Ladies+Tailor';" class="max-h-[56vh] w-auto object-contain rounded-2xl">
+            </div>
+
+            <div class="p-5 space-y-4">
+                <p id="lb-desc" class="text-sm text-ink-700"></p>
+                <div class="flex flex-col sm:flex-row gap-3">
+                    <a id="lb-call-btn" href="tel:+916300568966" class="flex-1 inline-flex items-center justify-center gap-2 bg-maroon-700 hover:bg-maroon-800 text-white font-extrabold text-sm py-3 px-4 rounded-xl transition">
+                        <i class="fa-solid fa-phone-volume text-gold-200"></i>
+                        <span>ఈ డిజైన్ కోసం ఫోన్ చేయండి</span>
+                    </a>
+                    <a id="lb-wa-btn" href="https://wa.me/916300568966" target="_blank" rel="noopener noreferrer" class="flex-1 inline-flex items-center justify-center gap-2 bg-green-600 hover:bg-green-700 text-white font-extrabold text-sm py-3 px-4 rounded-xl transition">
+                        <i class="fa-brands fa-whatsapp text-base"></i>
+                        <span>WhatsApp లో అడగండి</span>
+                    </a>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- =====================================================================
+         JAVASCRIPT APPLICATION LOGIC
+         ===================================================================== -->
+    <script>
+        const SHOP_ADDRESS_TE = 'వివర్స్ కాలనీ, రుస్తుంబాద, నరసాపూర్ - 534275';
+        const SHOP_ADDRESS_EN = 'Vivars Colony, Rustumabada, Narsapur - 534275';
+        const DEFAULT_PHONE = '6300568966';
+        const STORAGE_PHONE_KEY = 'syamala_tailor_phone_v2';
+        const STORAGE_CUSTOM_PHOTOS_KEY = 'syamala_tailor_custom_photos_v1';
+        const STORAGE_MEASUREMENTS_KEY = 'syamala_tailor_measurements_v1';
+
+        const CATEGORIES = [
+            {
+                id: 'అన్నీ',
+                label: 'అన్నీ',
+                icon: 'fa-solid fa-wand-magic-sparkles',
+                desc: 'గర్ల్స్ వేర్, లెహంగాలు, ఆల్టరేషన్స్, సారీ ఫాల్ & పికో, ఇతర మహిళల దుస్తులు, బ్లౌజ్ డిజైన్లు మరియు డ్రెస్సులు'
+            },
+            {
+        // Medium-sized sample images for each stitching category
+        const DEFAULT_DESIGNS = [
+            {
+                id: 'def-fall-1',
+                category: 'సారీ ఫాల్ & పికో',
+                title: 'సారీ ఫాల్ & పికో ఫినిషింగ్',
+                desc: 'చీర ముడతలు రాకుండా నీట్‌గా సారీ ఫాల్ కుట్టడం మరియు మ్యాచింగ్ పికో.',
+                image: 'image_9805c5.jpg',
+                isCustom: false,
+                time: 'అదే రోజు'
+            },
+            {
+                id: 'def-dress-1',
+                category: 'డ్రెస్సులు & కుర్తీలు',
+                title: 'మెరూన్ పట్టు లాంగ్ గౌన్ / డ్రెస్',
+                desc: 'ఫ్లోర్ లెంగ్త్ లాంగ్ ఫ్రాక్స్, జరీ బోర్డర్ గౌన్లు మరియు స్టైలిష్ కుర్తీలు అద్భుతమైన ఫినిషింగ్‌తో.',
+                image: 'image_9805e2.jpg',
+                isCustom: false,
+                time: '2 - 4 రోజులు'
+            },
+            {
+                id: 'def-blouse-1',
+                category: 'బ్లౌజ్ డిజైన్లు',
+                title: 'మజెంటా స్కాలప్ నెక్ & బ్యాక్ డోరీ బ్లౌజ్',
+                desc: 'పట్టు చీరలకు సరిపోయే స్కాలప్ నెక్ డిజైన్, బ్యాక్ డోరీ మరియు నీట్ ఫిట్టింగ్.',
+                image: 'image_980600.jpg',
+                isCustom: false,
+                time: '2 - 3 రోజులు'
+            },
+            {
+                id: 'def-girls-1',
+                category: 'గర్ల్స్ వేర్',
+                title: 'పర్పుల్ గర్ల్స్ పట్టు ఫ్రాక్ & జాకెట్',
+                desc: 'పిల్లలకు సౌకర్యంగా ఉండే పట్టు ఫ్రాక్ మరియు అందమైన ఫ్లోరల్ జాకెట్ డిజైన్.',
+                image: 'image_98061e.jpg',
+                isCustom: false,
+                time: '1 - 2 రోజులు'
+            },
+            {
+                id: 'def-lehenga-1',
+                category: 'లెహంగాలు',
+                title: 'మింట్ గ్రీన్ & మజెంటా పట్టు లెహంగా',
+                desc: 'పండుగలు మరియు వేడుకలకు పర్ఫెక్ట్ నడుము ఫిట్టింగ్‌తో పట్టు హాఫ్-సారీ లెహంగా సెట్.',
+                image: 'image_98063d.jpg',
+                isCustom: false,
+                time: '3 - 5 రోజులు'
+            }
+        ];
+
+        const FEATURED_DESIGNS = [...DEFAULT_DESIGNS];
+
+        function renderFeaturedShowcase() {
+            const grid = document.getElementById('featured-display-grid');
+            if (!grid) return;
+
+            const phone = getPhoneNumber();
+            const waBase = phone.startsWith('91') ? phone : `91${phone}`;
+
+            grid.innerHTML = FEATURED_DESIGNS.map(item => {
+                const waMsg = encodeURIComponent(
+                    `నమస్కారం శ్యామల లేడీస్ టైలర్ గారు, "${item.title}" (${item.category}) డిజైన్ కుట్టించడం గురించి వివరాలు తెలుసుకోవాలి.`
+                );
+                const waUrl = `https://wa.me/${waBase}?text=${waMsg}`;
+
+                return `
+                    <article class="bg-white border border-gold-200 hover:border-gold-400 rounded-2xl overflow-hidden shadow-2xs hover:shadow-soft transition flex flex-col">
+                        <div onclick="openLightboxById('${item.id}')" class="relative bg-ivory-100 h-52 sm:h-56 overflow-hidden cursor-zoom-in group">
+                            <img
+                                src="${item.image}"
+                                alt="${escapeHtml(item.title)}"
+                                onerror="this.onerror=null; this.src='https://placehold.co/600x450/FFFBF9/7A1632?text=${encodeURIComponent(item.category)}';"
+                                class="w-full h-full object-cover object-top group-hover:scale-105 transition duration-500"
+                            >
+                            <span class="absolute top-2 left-2 bg-white/95 text-maroon-700 border border-gold-300 text-[10px] font-extrabold px-2 py-0.5 rounded-full shadow-2xs">
+                                ${escapeHtml(item.category)}
+                            </span>
+                            <span class="absolute bottom-2 right-2 w-7 h-7 rounded-full bg-ink-900/60 text-white flex items-center justify-center text-xs opacity-90 group-hover:bg-maroon-700 transition">
+                                <i class="fa-solid fa-magnifying-glass-plus"></i>
+                            </span>
+                        </div>
+                        <div class="p-3 flex-1 flex flex-col justify-between gap-2.5">
+                            <h4 class="font-heading-te text-sm text-ink-900 leading-snug line-clamp-2">
+                                ${escapeHtml(item.title)}
+                            </h4>
+                            <a href="${waUrl}" target="_blank" rel="noopener noreferrer" class="w-full inline-flex items-center justify-center gap-1.5 bg-green-600 hover:bg-green-700 text-white font-extrabold text-[11px] py-2 px-2.5 rounded-xl transition">
+                                <i class="fa-brands fa-whatsapp text-sm"></i>
+                                <span>WhatsApp అడగండి</span>
+                            </a>
+                        </div>
+                    </article>
+                `;
+            }).join('');
+        }
+
+        function openLightboxById(id) {
+            const item = getAllDesigns().find(d => d.id === id);
+            if (!item) return;
+
+            const phone = getPhoneNumber();
+            const waBase = phone.startsWith('91') ? phone : `91${phone}`;
+            const waMsg = encodeURIComponent(
+                `నమస్కారం శ్యామల లేడీస్ టైలర్ గారు, "${item.title}" (${item.category}) డిజైన్ గురించి మాట్లాడాలి.`
+            );
+
+            document.getElementById('lb-category').textContent = item.isCustom ? `${item.category} • అమ్మగారు కుట్టినది ✨` : item.category;
+            document.getElementById('lb-title').textContent = item.title;
+            document.getElementById('lb-desc').textContent = item.desc;
+            const imgEl = document.getElementById('lb-img');
+            imgEl.src = item.image;
+            imgEl.alt = item.title;
+            document.querySelectorAll('.dynamic-wa-general-link').forEach(a => {
+                const text = encodeURIComponent('నమస్కారం శ్యామల లేడీస్ టైలర్ గారు, బట్టలు కుట్టించడం గురించి మాట్లాడాలి.');
+                a.href = `https://wa.me/${waBase}?text=${text}`;
+            });
+
+            renderFeaturedShowcase();
+            renderDesignsGrid();
+        }
+
+        function closeLightbox() {
+            const modal = document.getElementById('lightbox-modal');
+            modal.classList.add('hidden');
+            modal.classList.remove('flex');
+        }
+
+        // =====================================================================
+        // CUSTOMER MEASUREMENTS BOOK (కస్టమర్ కొలతల పుస్తకం)
+        // =====================================================================
+        function loadMeasurements() {
+            try {
+                const raw = localStorage.getItem(STORAGE_MEASUREMENTS_KEY);
+                measurementsList = raw ? JSON.parse(raw) : [];
+                if (!Array.isArray(measurementsList)) measurementsList = [];
+            } catch (e) {
+                measurementsList = [];
+            }
+            renderSavedMeasurements();
+        }
+
+        function saveMeasurement(event) {
+            event.preventDefault();
+            const editId = document.getElementById('m-edit-id').value;
+            const record = {
+                id: editId || `m-${Date.now()}`,
+                name: document.getElementById('m-name').value.trim(),
+                phone: document.getElementById('m-phone').value.trim(),
+                delivery: document.getElementById('m-delivery').value,
+                garment: document.getElementById('m-garment').value.trim(),
+                length: document.getElementById('m-length').value.trim(),
+                chest: document.getElementById('m-chest').value.trim(),
+                waist: document.getElementById('m-waist').value.trim(),
+                shoulder: document.getElementById('m-shoulder').value.trim(),
+                sleeveLen: document.getElementById('m-sleeve-len').value.trim(),
+                sleeveRound: document.getElementById('m-sleeve-round').value.trim(),
+                frontNeck: document.getElementById('m-front-neck').value.trim(),
+                backNeck: document.getElementById('m-back-neck').value.trim(),
+                fullLen: document.getElementById('m-full-len').value.trim(),
+                hip: document.getElementById('m-hip').value.trim(),
+                bottomLen: document.getElementById('m-bottom-len').value.trim(),
+                notes: document.getElementById('m-notes').value.trim(),
+                updatedAt: new Date().toLocaleDateString('te-IN')
+            };
+
+            if (editId) {
+                measurementsList = measurementsList.map(item => item.id === editId ? record : item);
+                showToast(`${record.name} గారి కొలతలు అప్‌డేట్ అయ్యాయి.`, 'success');
+            } else {
+                measurementsList = [record, ...measurementsList];
+                showToast(`${record.name} గారి కొలతలు సేవ్ అయ్యాయి.`, 'success');
+            }
+
+            try {
+                localStorage.setItem(STORAGE_MEASUREMENTS_KEY, JSON.stringify(measurementsList));
+            } catch (e) {
+                showToast('కొలతలు సేవ్ చేయడంలో సమస్య వచ్చింది.', 'error');
+            }
+
+            resetMeasurementForm();
+            renderSavedMeasurements();
+        }
+
+        function editMeasurement(id) {
+            const rec = measurementsList.find(item => item.id === id);
+            if (!rec) return;
+
+            document.getElementById('m-edit-id').value = rec.id;
+            document.getElementById('m-form-title').textContent = `${rec.name} - కొలతలు మార్చండి`;
+            document.getElementById('m-submit-label').textContent = 'మార్పులు సేవ్ చేయండి';
+
+            document.getElementById('m-name').value = rec.name || '';
+            document.getElementById('m-phone').value = rec.phone || '';
+            document.getElementById('m-delivery').value = rec.delivery || '';
+            document.getElementById('m-garment').value = rec.garment || '';
+            document.getElementById('m-length').value = rec.length || '';
+            document.getElementById('m-chest').value = rec.chest || '';
+            document.getElementById('m-waist').value = rec.waist || '';
+            document.getElementById('m-shoulder').value = rec.shoulder || '';
+            document.getElementById('m-sleeve-len').value = rec.sleeveLen || '';
+            document.getElementById('m-sleeve-round').value = rec.sleeveRound || '';
+            document.getElementById('m-front-neck').value = rec.frontNeck || '';
+            document.getElementById('m-back-neck').value = rec.backNeck || '';
+            document.getElementById('m-full-len').value = rec.fullLen || '';
+            document.getElementById('m-hip').value = rec.hip || '';
+            document.getElementById('m-bottom-len').value = rec.bottomLen || '';
+            document.getElementById('m-notes').value = rec.notes || '';
+
+            document.getElementById('measurements-book').scrollIntoView({ behavior: 'smooth' });
+        }
+
+        function deleteMeasurement(id) {
+            measurementsList = measurementsList.filter(item => item.id !== id);
+            try {
+                localStorage.setItem(STORAGE_MEASUREMENTS_KEY, JSON.stringify(measurementsList));
+            } catch (e) {
+                // ignore
+            }
+            renderSavedMeasurements();
+            showToast('కొలతల రికార్డు తొలగించబడింది.', 'success');
+        }
+
+        function resetMeasurementForm() {
+            document.getElementById('measurement-form').reset();
+            document.getElementById('m-edit-id').value = '';
+            document.getElementById('m-form-title').textContent = 'కొత్త కస్టమర్ కొలతలు';
+            document.getElementById('m-submit-label').textContent = 'కొలతలు సేవ్ చేయండి';
+        }
+
+        function formatMeasurementSummary(rec) {
+            const parts = [];
+            if (rec.length) parts.push(`పొడవు: ${rec.length}"`);
+            if (rec.chest) parts.push(`ఛాతీ: ${rec.chest}"`);
+            if (rec.waist) parts.push(`నడుము: ${rec.waist}"`);
+            if (rec.shoulder) parts.push(`భుజం: ${rec.shoulder}"`);
+            if (rec.sleeveLen) parts.push(`చేతి పొడవు: ${rec.sleeveLen}"`);
+            if (rec.sleeveRound) parts.push(`చేతి లూజ్: ${rec.sleeveRound}"`);
+            if (rec.frontNeck) parts.push(`ముందు మెడ: ${rec.frontNeck}"`);
+            if (rec.backNeck) parts.push(`వెనుక మెడ: ${rec.backNeck}"`);
+            if (rec.fullLen) parts.push(`ఫుల్ పొడవు: ${rec.fullLen}"`);
+            if (rec.hip) parts.push(`హిప్: ${rec.hip}"`);
+            if (rec.bottomLen) parts.push(`ప్యాంట్/లెహంగా పొడవు: ${rec.bottomLen}"`);
+            return parts;
+        }
+
+        function printMeasurement(id) {
+            const rec = measurementsList.find(item => item.id === id);
+            if (!rec) return;
+
+            const specs = formatMeasurementSummary(rec);
+            const printArea = document.getElementById('print-slip-area');
+            printArea.innerHTML = `
+                <div style="border: 2px solid #7A1632; border-radius: 12px; padding: 20px; font-family: 'Noto Sans Telugu', sans-serif;">
+                    <h2 style="margin: 0 0 4px 0; color: #7A1632;">Syamala Ladies Tailor - శ్యామల లేడీస్ టైలర్</h2>
+                    <p style="margin: 0 0 4px 0; font-size: 13px; color: #333;">${SHOP_ADDRESS_TE} (${SHOP_ADDRESS_EN})</p>
+                    <p style="margin: 0 0 12px 0; font-size: 12px; color: #555;">కస్టమర్ కొలతల స్లిప్ • ఫోన్: ${formatDisplayPhone(getPhoneNumber())}</p>
+                    <hr style="border: 0; border-top: 1px solid #ddd; margin: 10px 0;">
+                    <p><strong>పేరు:</strong> ${escapeHtml(rec.name)} &nbsp;&nbsp;|&nbsp;&nbsp; <strong>ఫోన్:</strong> ${escapeHtml(rec.phone || '-')}</p>
+                    <p><strong>దుస్తువు:</strong> ${escapeHtml(rec.garment || '-')} &nbsp;&nbsp;|&nbsp;&nbsp; <strong>డెలివరీ:</strong> ${escapeHtml(rec.delivery || '-')}</p>
+                    <p><strong>కొలతలు:</strong> ${specs.length ? specs.join(' • ') : '-'}</p>
+                    ${rec.notes ? `<p><strong>నోట్స్:</strong> ${escapeHtml(rec.notes)}</p>` : ''}
+                </div>
+            `;
+            printArea.classList.remove('hidden');
+            window.print();
+            setTimeout(() => {
+                printArea.classList.add('hidden');
+                printArea.innerHTML = '';
+            }, 500);
+        }
+
+        function sendMeasurementWhatsapp(id) {
+            const rec = measurementsList.find(item => item.id === id);
+            if (!rec) return;
+
+            const specs = formatMeasurementSummary(rec);
+            const lines = [
+                `*శ్యామల లేడీస్ టైలర్ - కొలతల వివరాలు*`,
+                `📍 ${SHOP_ADDRESS_TE}`,
+                `పేరు: ${rec.name}`,
+                rec.phone ? `ఫోన్: ${rec.phone}` : '',
+                rec.garment ? `దుస్తువు: ${rec.garment}` : '',
+                rec.delivery ? `డెలివరీ తేదీ: ${rec.delivery}` : '',
+                specs.length ? `కొలతలు: ${specs.join(', ')}` : '',
+                rec.notes ? `నోట్స్: ${rec.notes}` : ''
+            ].filter(Boolean).join('\n');
+
+            const targetDigits = (rec.phone || getPhoneNumber()).replace(/\D/g, '');
+            const waTarget = targetDigits.length >= 10
+                ? (targetDigits.startsWith('91') ? targetDigits : `91${targetDigits.slice(-10)}`)
+                : `91${getPhoneNumber()}`;
+
+            window.open(`https://wa.me/${waTarget}?text=${encodeURIComponent(lines)}`, '_blank', 'noopener,noreferrer');
+        }
+
+        function renderSavedMeasurements() {
+            const listEl = document.getElementById('saved-measurements-list');
+            const query = (document.getElementById('m-search').value || '').trim().toLowerCase();
+
+            const filtered = measurementsList.filter(rec => {
+                if (!query) return true;
+                return (
+                    (rec.name && rec.name.toLowerCase().includes(query)) ||
+                    (rec.phone && rec.phone.toLowerCase().includes(query)) ||
+                    (rec.garment && rec.garment.toLowerCase().includes(query))
+                );
+            });
+
+            document.getElementById('saved-m-count').textContent = measurementsList.length;
+
+            if (filtered.length === 0) {
+                listEl.innerHTML = `
+                    <div class="bg-white border border-gold-200 rounded-2xl p-6 text-center text-xs sm:text-sm text-ink-700">
+                        ఇంకా కొలతల రికార్డులు లేవు. ఎడమవైపు ఫారమ్‌లో కొలతలు రాసి సేవ్ చేయండి.
+                    </div>
+                `;
+                return;
+            }
+
+            listEl.innerHTML = filtered.map(rec => {
+                const specs = formatMeasurementSummary(rec);
+                return `
+                    <div class="bg-white border border-gold-200 rounded-2xl p-4 space-y-2.5">
+                        <div class="flex items-start justify-between gap-2">
+                            <div>
+                                <h4 class="font-bold text-ink-900 text-sm sm:text-base">${escapeHtml(rec.name)}</h4>
+                                <p class="text-xs text-ink-700">
+                                    ${rec.phone ? `📞 ${escapeHtml(rec.phone)}` : ''}
+                                    ${rec.delivery ? ` • 📅 ${escapeHtml(rec.delivery)}` : ''}
+                                </p>
+                                ${rec.garment ? `<p class="text-xs font-semibold text-maroon-700 mt-0.5">${escapeHtml(rec.garment)}</p>` : ''}
+                            </div>
+                            <div class="flex items-center gap-1 shrink-0">
+                                <button type="button" onclick="editMeasurement('${rec.id}')" class="w-8 h-8 rounded-lg bg-ivory-100 hover:bg-gold-50 border border-gold-200 text-ink-700 hover:text-maroon-700 flex items-center justify-center cursor-pointer" title="మార్చండి">
+                                    <i class="fa-solid fa-pen text-xs"></i>
+                                </button>
+                                <button type="button" onclick="printMeasurement('${rec.id}')" class="w-8 h-8 rounded-lg bg-ivory-100 hover:bg-gold-50 border border-gold-200 text-ink-700 hover:text-maroon-700 flex items-center justify-center cursor-pointer" title="ప్రింట్">
+                                    <i class="fa-solid fa-print text-xs"></i>
+                                </button>
+                                <button type="button" onclick="sendMeasurementWhatsapp('${rec.id}')" class="w-8 h-8 rounded-lg bg-green-600 hover:bg-green-700 text-white flex items-center justify-center cursor-pointer" title="WhatsApp">
+                                    <i class="fa-brands fa-whatsapp text-sm"></i>
+                                </button>
+                                <button type="button" onclick="deleteMeasurement('${rec.id}')" class="w-8 h-8 rounded-lg bg-ivory-100 hover:bg-maroon-50 border border-gold-200 text-ink-500 hover:text-maroon-700 flex items-center justify-center cursor-pointer" title="తొలగించండి">
+                                    <i class="fa-solid fa-trash text-xs"></i>
+                                </button>
+                            </div>
+                        </div>
+
+                        ${specs.length ? `
+                            <div class="flex flex-wrap gap-1.5 pt-1">
+                                ${specs.map(s => `<span class="bg-ivory-100 border border-gold-200 text-ink-900 text-[11px] font-bold px-2.5 py-0.5 rounded-lg">${escapeHtml(s)}</span>`).join('')}
+                            </div>
+                        ` : ''}
+
+                        ${rec.notes ? `<p class="text-xs text-ink-700 bg-ivory-100 rounded-xl px-3 py-1.5 border border-gold-100">${escapeHtml(rec.notes)}</p>` : ''}
+                    </div>
+                `;
+            }).join('');
+        }
+
+        // =====================================================================
+        // UTILITIES & INITIALIZATION
+        // =====================================================================
+        function escapeHtml(str) {
+            return String(str || '')
+                .replace(/&/g, '&amp;')
+                .replace(/</g, '&lt;')
+                .replace(/>/g, '&gt;')
+                .replace(/"/g, '&quot;')
+                .replace(/'/g, '&#39;');
+        }
+
+        let toastTimer = null;
+        function showToast(message, type = 'success') {
+            const banner = document.getElementById('toast-banner');
+            const msgEl = document.getElementById('toast-message');
+            const iconEl = document.getElementById('toast-icon');
+            msgEl.textContent = message;
+
+            if (type === 'error') {
+                iconEl.className = 'w-8 h-8 rounded-full bg-maroon-100 text-maroon-800 flex items-center justify-center shrink-0 mt-0.5';
+                iconEl.innerHTML = '<i class="fa-solid fa-circle-exclamation"></i>';
+            } else {
+                iconEl.className = 'w-8 h-8 rounded-full bg-gold-100 text-gold-700 flex items-center justify-center shrink-0 mt-0.5';
+                iconEl.innerHTML = '<i class="fa-solid fa-circle-check"></i>';
+            }
+
+            banner.classList.remove('opacity-0', '-translate-y-3');
+            banner.classList.add('opacity-100', 'translate-y-0');
+
+            clearTimeout(toastTimer);
+            toastTimer = setTimeout(hideToast, 3500);
+        }
+
+        function hideToast() {
+            const banner = document.getElementById('toast-banner');
+            banner.classList.add('opacity-0', '-translate-y-3');
+            banner.classList.remove('opacity-100', 'translate-y-0');
+        }
+
+        document.addEventListener('DOMContentLoaded', () => {
+            document.getElementById('year').textContent = new Date().getFullYear();
+            loadCustomPhotos();
+            loadMeasurements();
+            renderCategoryTabs();
+            renderBill();
+            applyPhoneLinks();
+        });
+    </script>
+</body>
+</html>
